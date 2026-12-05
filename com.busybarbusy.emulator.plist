@@ -8,10 +8,10 @@
   <key>ProgramArguments</key>
   <array>
     <string>/opt/homebrew/bin/node</string>
-    <string>/Users/wootock/Apps/busybar-emulator/server.js</string>
+    <string>/Users/YOUR_USER/Apps/busybar-emulator/server.js</string>
   </array>
   <key>WorkingDirectory</key>
-  <string>/Users/wootock/Apps/busybar-emulator</string>
+  <string>/Users/YOUR_USER/Apps/busybar-emulator</string>
   <key>EnvironmentVariables</key>
   <dict>
     <key>PORT</key>

@@ -7,11 +7,11 @@
   <string>com.busybarbusy.service</string>
   <key>ProgramArguments</key>
   <array>
-    <string>/Users/wootock/Apps/busy/.venv/bin/python</string>
-    <string>/Users/wootock/Apps/busy/app.py</string>
+    <string>/Users/YOUR_USER/Apps/busy/.venv/bin/python</string>
+    <string>/Users/YOUR_USER/Apps/busy/app.py</string>
   </array>
   <key>WorkingDirectory</key>
-  <string>/Users/wootock/Apps/busy</string>
+  <string>/Users/YOUR_USER/Apps/busy</string>
   <key>EnvironmentVariables</key>
   <dict>
     <key>PYTHONUNBUFFERED</key>

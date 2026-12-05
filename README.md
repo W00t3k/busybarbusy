@@ -50,7 +50,7 @@ For reliable physical START/STOP control on macOS, install the included
 LaunchAgent so exactly one controller stays alive:
 
 ```sh
-cp com.busybarbusy.service.plist ~/Library/LaunchAgents/
+sed "s#/Users/YOUR_USER#$HOME#g" com.busybarbusy.service.plist > ~/Library/LaunchAgents/com.busybarbusy.service.plist
 launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.busybarbusy.service.plist
 ```
 
@@ -94,7 +94,7 @@ preview.
 
 ## Display behavior
 
-The default device address is `http://192.168.2.199`. Priority `50` lets normal
+The default device address is the BusyBar's LAN address (set it in Settings). Priority `50` lets normal
 built-in apps replace the ticker but does not interrupt an active BUSY/CUSTOM
 session at priority `90`. Use priority `90` or higher only when interruption is
 intentional.
